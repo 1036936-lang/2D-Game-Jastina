@@ -2,10 +2,23 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 [DisallowMultipleComponent]
 public class FreezeEnemies : MonoBehaviour
 {
+    [Header("Freeze Settings")]
+    public int maxFreezeUses = 5;
+    public int freezeCost = 10;
+    public float freezeDuration = 3f;
+
+    [Header("Player Money")]
+    public PlayerMoney playerMoney;
+
+    [Header("Freeze Icons")]
+    public GameObject[] freezeIcons;
+
+    private int remainingUses;
     private bool isFreezing;
 
     private readonly List<PausedEnemy> pausedEnemies = new();
@@ -17,6 +30,23 @@ public class FreezeEnemies : MonoBehaviour
         public RigidbodyConstraints2D originalConstraints;
     }
 
+    private void Start()
+    {
+        remainingUses = maxFreezeUses;
+
+        if (playerMoney == null)
+        {
+            playerMoney = GetComponent<PlayerMoney>();
+        }
+
+        if (playerMoney == null)
+        {
+            playerMoney = FindFirstObjectByType<PlayerMoney>();
+        }
+
+        UpdateFreezeIcons();
+    }
+
     private void Update()
     {
         if (Keyboard.current == null || Time.timeScale == 0f)
@@ -24,15 +54,74 @@ public class FreezeEnemies : MonoBehaviour
 
         if (Keyboard.current.fKey.wasPressedThisFrame && !isFreezing)
         {
-            StartCoroutine(PauseEnemies());
+            TryFreeze();
         }
+    }
+
+    private void TryFreeze()
+    {
+        if (remainingUses <= 0)
+        {
+            Debug.Log("No freeze uses remaining!");
+            return;
+        }
+
+        if (playerMoney == null)
+        {
+            Debug.LogWarning("Player Money is not assigned!");
+            return;
+        }
+
+        if (!playerMoney.CanAfford(freezeCost))
+        {
+            Debug.Log("You need 10 coins to freeze enemies!");
+            return;
+        }
+
+        if (!playerMoney.SpendMoney(freezeCost))
+            return;
+
+        remainingUses--;
+
+        UpdateFreezeIcons();
+
+        StartCoroutine(PauseEnemies());
+    }
+
+    private void UpdateFreezeIcons()
+    {
+        if (freezeIcons == null)
+            return;
+
+        for (int i = 0; i < freezeIcons.Length; i++)
+        {
+            if (freezeIcons[i] == null)
+                continue;
+
+            Image iceImage = freezeIcons[i].GetComponent<Image>();
+
+            if (iceImage != null)
+            {
+                iceImage.enabled = i < remainingUses;
+            }
+            else
+            {
+                Debug.LogWarning(
+                    "Image component missing on " +
+                    freezeIcons[i].name
+                );
+            }
+        }
+
+        Debug.Log("Freeze uses remaining: " + remainingUses);
     }
 
     private IEnumerator PauseEnemies()
     {
         isFreezing = true;
 
-        float finishTime = Time.realtimeSinceStartup + 3f;
+        float finishTime =
+            Time.realtimeSinceStartup + freezeDuration;
 
         while (Time.realtimeSinceStartup < finishTime)
         {
@@ -54,14 +143,18 @@ public class FreezeEnemies : MonoBehaviour
 
                 if (saved.body != null)
                 {
-                    saved.originalConstraints = saved.body.constraints;
+                    saved.originalConstraints =
+                        saved.body.constraints;
+
                     saved.body.linearVelocity = Vector2.zero;
                     saved.body.angularVelocity = 0f;
+
                     saved.body.constraints =
                         RigidbodyConstraints2D.FreezeAll;
                 }
 
                 pausedEnemies.Add(saved);
+
                 enemy.enabled = false;
             }
 
@@ -88,7 +181,8 @@ public class FreezeEnemies : MonoBehaviour
         {
             if (saved.body != null)
             {
-                saved.body.constraints = saved.originalConstraints;
+                saved.body.constraints =
+                    saved.originalConstraints;
             }
 
             if (saved.movement != null)
@@ -98,12 +192,14 @@ public class FreezeEnemies : MonoBehaviour
         }
 
         pausedEnemies.Clear();
+
         isFreezing = false;
     }
 
     private void OnDisable()
     {
         StopAllCoroutines();
+
         ResumeEnemies();
     }
 }

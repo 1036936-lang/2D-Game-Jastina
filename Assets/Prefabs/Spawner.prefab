@@ -15,7 +15,6 @@ GameObject:
   - component: {fileID: 8106113043303218675}
   - component: {fileID: 4246964604721713052}
   - component: {fileID: 3685594692577444799}
-  - component: {fileID: 8727790617358348626}
   - component: {fileID: 3460540181480415754}
   m_Layer: 0
   m_Name: Spawner
@@ -59,8 +58,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -82,7 +79,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
@@ -201,7 +197,7 @@ BoxCollider2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4851769617863038759}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
@@ -320,56 +316,6 @@ MonoBehaviour:
   destroyEnemiesKey: 23
   spawnTimer: 0
   spawnedEnemies: []
---- !u!114 &8727790617358348626
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4851769617863038759}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5a72a0579e2e0ea44b45900aaa9d8e55, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  maxHP: 20
-  currentHP: 0
-  xpReward: 5
-  moneyReward: 1
-  killReward: 1
-  playerExperience: {fileID: 0}
-  playerMoney: {fileID: 0}
-  playerKills: {fileID: 0}
-  coinPrefab: {fileID: 0}
-  coinsToDrop: 1
-  coinDropChance: 0.5
-  coinSpreadRadius: 0.5
-  spriteRenderer: {fileID: 0}
-  useHitFlash: 1
-  hitFlashColor: {r: 1, g: 0, b: 0, a: 1}
-  flashDuration: 0.1
-  audioSource: {fileID: 3460540181480415754}
-  hitSound: {fileID: 0}
-  deathSound: {fileID: 0}
-  onDie:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3685594692577444799}
-        m_TargetAssemblyTypeName: EnemySpawner, Assembly-CSharp
-        m_MethodName: SpawnerDestroyed
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  enableDebugKeys: 1
-  showDebugLogs: 1
-  debugDamageKey: 35
-  debugDamageAmount: 1
 --- !u!82 &3460540181480415754
 AudioSource:
   m_ObjectHideFlags: 0

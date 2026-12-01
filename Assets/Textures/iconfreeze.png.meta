@@ -1,0 +1,7163 @@
+fileFormatVersion: 2
+guid: 7704eccf201f76340ac6c3680f5252de
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 869539205707442345
+    second: iconfreeze_0
+  - first:
+      213: -6503630495638226660
+    second: iconfreeze_1
+  - first:
+      213: -4563886080052277751
+    second: iconfreeze_2
+  - first:
+      213: 5040096556085152425
+    second: iconfreeze_3
+  - first:
+      213: 4720120017763143481
+    second: iconfreeze_4
+  - first:
+      213: 6119625060412575559
+    second: iconfreeze_5
+  - first:
+      213: -4962478913630612133
+    second: iconfreeze_6
+  - first:
+      213: 2103307673942469585
+    second: iconfreeze_7
+  - first:
+      213: -3572942750267970338
+    second: iconfreeze_8
+  - first:
+      213: -8701537283985395812
+    second: iconfreeze_9
+  - first:
+      213: 6404122095366963994
+    second: iconfreeze_10
+  - first:
+      213: 2138927020760196265
+    second: iconfreeze_11
+  - first:
+      213: 6538023027191543769
+    second: iconfreeze_12
+  - first:
+      213: -7742726674805151714
+    second: iconfreeze_13
+  - first:
+      213: 7520333131406058565
+    second: iconfreeze_14
+  - first:
+      213: -928640328611016023
+    second: iconfreeze_15
+  - first:
+      213: -3013155138750811802
+    second: iconfreeze_16
+  - first:
+      213: -693668450314855471
+    second: iconfreeze_17
+  - first:
+      213: 3030377973435022883
+    second: iconfreeze_18
+  - first:
+      213: -550706064434266924
+    second: iconfreeze_19
+  - first:
+      213: 8905074786720697637
+    second: iconfreeze_20
+  - first:
+      213: -8356050773384315075
+    second: iconfreeze_21
+  - first:
+      213: 4261712448601281277
+    second: iconfreeze_22
+  - first:
+      213: 2216801291220359384
+    second: iconfreeze_23
+  - first:
+      213: -8389763236464919223
+    second: iconfreeze_24
+  - first:
+      213: 6677759354271699809
+    second: iconfreeze_25
+  - first:
+      213: 827900147720433008
+    second: iconfreeze_26
+  - first:
+      213: -1252918481740654956
+    second: iconfreeze_27
+  - first:
+      213: 6075253865491758120
+    second: iconfreeze_28
+  - first:
+      213: -8877238992680995876
+    second: iconfreeze_29
+  - first:
+      213: 3098588065098600230
+    second: iconfreeze_30
+  - first:
+      213: 7811039666509659075
+    second: iconfreeze_31
+  - first:
+      213: 6559665111806875118
+    second: iconfreeze_32
+  - first:
+      213: 4107999398116899422
+    second: iconfreeze_33
+  - first:
+      213: -8639636052883864133
+    second: iconfreeze_34
+  - first:
+      213: 9154414101194071179
+    second: iconfreeze_35
+  - first:
+      213: 786886767243045753
+    second: iconfreeze_36
+  - first:
+      213: -6483804974378078941
+    second: iconfreeze_37
+  - first:
+      213: -2462374129195302888
+    second: iconfreeze_38
+  - first:
+      213: -7605795240085587810
+    second: iconfreeze_39
+  - first:
+      213: -7939009094201287716
+    second: iconfreeze_40
+  - first:
+      213: 6840385184194423613
+    second: iconfreeze_41
+  - first:
+      213: -2982529484513980535
+    second: iconfreeze_42
+  - first:
+      213: 2233723795590612076
+    second: iconfreeze_43
+  - first:
+      213: -4975023930285654818
+    second: iconfreeze_44
+  - first:
+      213: 8435860772313648281
+    second: iconfreeze_45
+  - first:
+      213: 8805649631319220472
+    second: iconfreeze_46
+  - first:
+      213: 95219363460099775
+    second: iconfreeze_47
+  - first:
+      213: 7625571912433311176
+    second: iconfreeze_48
+  - first:
+      213: 2025762919207011805
+    second: iconfreeze_49
+  - first:
+      213: -7368096794231377689
+    second: iconfreeze_50
+  - first:
+      213: 1771959456484545697
+    second: iconfreeze_51
+  - first:
+      213: -4209035361590607071
+    second: iconfreeze_52
+  - first:
+      213: 1660712062853523517
+    second: iconfreeze_53
+  - first:
+      213: -4291023112504329347
+    second: iconfreeze_54
+  - first:
+      213: -4442434124557244057
+    second: iconfreeze_55
+  - first:
+      213: 5122185590439613100
+    second: iconfreeze_56
+  - first:
+      213: 1387753242863529687
+    second: iconfreeze_57
+  - first:
+      213: -6161622461120633305
+    second: iconfreeze_58
+  - first:
+      213: 6151066436453414657
+    second: iconfreeze_59
+  - first:
+      213: -2817804256242980711
+    second: iconfreeze_60
+  - first:
+      213: -570544134826998560
+    second: iconfreeze_61
+  - first:
+      213: -7356275937161279931
+    second: iconfreeze_62
+  - first:
+      213: -7179902343315792517
+    second: iconfreeze_63
+  - first:
+      213: 3485761064319855647
+    second: iconfreeze_64
+  - first:
+      213: -189411729984965241
+    second: iconfreeze_65
+  - first:
+      213: 8379949404906673575
+    second: iconfreeze_66
+  - first:
+      213: 2564304237900668451
+    second: iconfreeze_67
+  - first:
+      213: -7901997935179922864
+    second: iconfreeze_68
+  - first:
+      213: -8956653045084032412
+    second: iconfreeze_69
+  - first:
+      213: 5210436837759596688
+    second: iconfreeze_70
+  - first:
+      213: 7385035150365189926
+    second: iconfreeze_71
+  - first:
+      213: -7136767431670150938
+    second: iconfreeze_72
+  - first:
+      213: 2679906807653292888
+    second: iconfreeze_73
+  - first:
+      213: 8806343117526304531
+    second: iconfreeze_74
+  - first:
+      213: 5016746144297700108
+    second: iconfreeze_75
+  - first:
+      213: -2548715114560754774
+    second: iconfreeze_76
+  - first:
+      213: 858285485298409844
+    second: iconfreeze_77
+  - first:
+      213: -3089520888367612003
+    second: iconfreeze_78
+  - first:
+      213: 9187025916183349594
+    second: iconfreeze_79
+  - first:
+      213: 7776966662634336283
+    second: iconfreeze_80
+  - first:
+      213: 9046523017231587790
+    second: iconfreeze_81
+  - first:
+      213: 7952257846088876568
+    second: iconfreeze_82
+  - first:
+      213: 4204088933027072231
+    second: iconfreeze_83
+  - first:
+      213: 3503842697251050289
+    second: iconfreeze_84
+  - first:
+      213: -4777944441517255702
+    second: iconfreeze_85
+  - first:
+      213: 5306512002233709673
+    second: iconfreeze_86
+  - first:
+      213: 4413963516610659746
+    second: iconfreeze_87
+  - first:
+      213: 2835184938395147108
+    second: iconfreeze_88
+  - first:
+      213: 4893754936905531067
+    second: iconfreeze_89
+  - first:
+      213: -4820114795217294289
+    second: iconfreeze_90
+  - first:
+      213: 1080903690228712490
+    second: iconfreeze_91
+  - first:
+      213: 3956187414159709012
+    second: iconfreeze_92
+  - first:
+      213: -1801362707446047993
+    second: iconfreeze_93
+  - first:
+      213: -7260785718806814752
+    second: iconfreeze_94
+  - first:
+      213: -8272323747369327057
+    second: iconfreeze_95
+  - first:
+      213: 3432754930170202949
+    second: iconfreeze_96
+  - first:
+      213: 1753181046249650699
+    second: iconfreeze_97
+  - first:
+      213: -909237992928153545
+    second: iconfreeze_98
+  - first:
+      213: -3426630226609717958
+    second: iconfreeze_99
+  - first:
+      213: 5416627729049202129
+    second: iconfreeze_100
+  - first:
+      213: -1825834529489605476
+    second: iconfreeze_101
+  - first:
+      213: -4603744265507156202
+    second: iconfreeze_102
+  - first:
+      213: -6752104165390335478
+    second: iconfreeze_103
+  - first:
+      213: 761790694698651712
+    second: iconfreeze_104
+  - first:
+      213: -8306008755240809270
+    second: iconfreeze_105
+  - first:
+      213: 6632020878566039342
+    second: iconfreeze_106
+  - first:
+      213: -2031199502306401692
+    second: iconfreeze_107
+  - first:
+      213: 6145971408049697266
+    second: iconfreeze_108
+  - first:
+      213: -4181944972736886380
+    second: iconfreeze_109
+  - first:
+      213: 53155588365103974
+    second: iconfreeze_110
+  - first:
+      213: -1846124196986404332
+    second: iconfreeze_111
+  - first:
+      213: -4097815327963835488
+    second: iconfreeze_112
+  - first:
+      213: -1501939985186022183
+    second: iconfreeze_113
+  - first:
+      213: 7187640379344788981
+    second: iconfreeze_114
+  - first:
+      213: 3694515745352687171
+    second: iconfreeze_115
+  - first:
+      213: -2927530010878533651
+    second: iconfreeze_116
+  - first:
+      213: 2219035646798493355
+    second: iconfreeze_117
+  - first:
+      213: 3784426803816790952
+    second: iconfreeze_118
+  - first:
+      213: 7161900501185648096
+    second: iconfreeze_119
+  - first:
+      213: 7575418777846298706
+    second: iconfreeze_120
+  - first:
+      213: -5386773269082851368
+    second: iconfreeze_121
+  - first:
+      213: -7570780749081054234
+    second: iconfreeze_122
+  - first:
+      213: 8097670760533850975
+    second: iconfreeze_123
+  - first:
+      213: -7218379418769092469
+    second: iconfreeze_124
+  - first:
+      213: -1303677090165189846
+    second: iconfreeze_125
+  - first:
+      213: -6680173165749566796
+    second: iconfreeze_126
+  - first:
+      213: -5082251635499899818
+    second: iconfreeze_127
+  - first:
+      213: -1376017502565987252
+    second: iconfreeze_128
+  - first:
+      213: -4328275850192476106
+    second: iconfreeze_129
+  - first:
+      213: -1361339199067433215
+    second: iconfreeze_130
+  - first:
+      213: 2282089129547415136
+    second: iconfreeze_131
+  - first:
+      213: -4848139896839143185
+    second: iconfreeze_132
+  - first:
+      213: -7305905317830362303
+    second: iconfreeze_133
+  - first:
+      213: -840081800213513950
+    second: iconfreeze_134
+  - first:
+      213: 5541043693183955181
+    second: iconfreeze_135
+  - first:
+      213: -6291194839311466002
+    second: iconfreeze_136
+  - first:
+      213: -7084009194774280544
+    second: iconfreeze_137
+  - first:
+      213: 6479149202928168731
+    second: iconfreeze_138
+  - first:
+      213: 2764891375279823584
+    second: iconfreeze_139
+  - first:
+      213: 6142898912537212478
+    second: iconfreeze_140
+  - first:
+      213: -6656298359199623881
+    second: iconfreeze_141
+  - first:
+      213: 5147494401181237616
+    second: iconfreeze_142
+  - first:
+      213: 8296971872202638529
+    second: iconfreeze_143
+  - first:
+      213: 6520558181385709941
+    second: iconfreeze_144
+  - first:
+      213: -8189328680308808527
+    second: iconfreeze_145
+  - first:
+      213: -6573671090512004296
+    second: iconfreeze_146
+  - first:
+      213: 1165022156900472821
+    second: iconfreeze_147
+  - first:
+      213: 7966814423637273196
+    second: iconfreeze_148
+  - first:
+      213: -8947612822882879623
+    second: iconfreeze_149
+  - first:
+      213: 2796177589420569469
+    second: iconfreeze_150
+  - first:
+      213: 4025818494064989896
+    second: iconfreeze_151
+  - first:
+      213: 5713397328078167095
+    second: iconfreeze_152
+  - first:
+      213: -8700572697858984194
+    second: iconfreeze_153
+  - first:
+      213: 5057477926142437054
+    second: iconfreeze_154
+  - first:
+      213: -3678587002019392110
+    second: iconfreeze_155
+  - first:
+      213: 4199944588260709097
+    second: iconfreeze_156
+  - first:
+      213: -8774988730523093872
+    second: iconfreeze_157
+  - first:
+      213: -792958663137814669
+    second: iconfreeze_158
+  - first:
+      213: -499407464284967356
+    second: iconfreeze_159
+  - first:
+      213: 295486470503868420
+    second: iconfreeze_160
+  - first:
+      213: -4829116035539924195
+    second: iconfreeze_161
+  - first:
+      213: -8055015792195828089
+    second: iconfreeze_162
+  - first:
+      213: -8900193170718654891
+    second: iconfreeze_163
+  - first:
+      213: -440558222681864006
+    second: iconfreeze_164
+  - first:
+      213: -4939738090160718997
+    second: iconfreeze_165
+  - first:
+      213: -5625657327479296145
+    second: iconfreeze_166
+  - first:
+      213: -1396631763449351972
+    second: iconfreeze_167
+  - first:
+      213: -3770849110421925948
+    second: iconfreeze_168
+  - first:
+      213: 1859155706830274166
+    second: iconfreeze_169
+  - first:
+      213: 9042888060192618553
+    second: iconfreeze_170
+  - first:
+      213: -4213740739351938885
+    second: iconfreeze_171
+  - first:
+      213: -9145309595859515860
+    second: iconfreeze_172
+  - first:
+      213: -4239308426111087272
+    second: iconfreeze_173
+  - first:
+      213: -3350631390272691729
+    second: iconfreeze_174
+  - first:
+      213: 1607328762524560919
+    second: iconfreeze_175
+  - first:
+      213: 96982047379281838
+    second: iconfreeze_176
+  - first:
+      213: -5048946613192725467
+    second: iconfreeze_177
+  - first:
+      213: -796533497766525318
+    second: iconfreeze_178
+  - first:
+      213: 3819996131710907239
+    second: iconfreeze_179
+  - first:
+      213: -1292698533389498734
+    second: iconfreeze_180
+  - first:
+      213: 2461075597768639938
+    second: iconfreeze_181
+  - first:
+      213: -8486876023987811207
+    second: iconfreeze_182
+  - first:
+      213: -262461415397282622
+    second: iconfreeze_183
+  - first:
+      213: 1997235712681643569
+    second: iconfreeze_184
+  - first:
+      213: -2754678073745982330
+    second: iconfreeze_185
+  - first:
+      213: 484163918639421094
+    second: iconfreeze_186
+  - first:
+      213: 8182132815781394600
+    second: iconfreeze_187
+  - first:
+      213: -7248517237897829274
+    second: iconfreeze_188
+  - first:
+      213: 4843983661252900582
+    second: iconfreeze_189
+  - first:
+      213: 6519964703827722633
+    second: iconfreeze_190
+  - first:
+      213: 8604886490224429728
+    second: iconfreeze_191
+  - first:
+      213: 5021595689430178012
+    second: iconfreeze_192
+  - first:
+      213: 2827659272405321951
+    second: iconfreeze_193
+  - first:
+      213: -4674242147654220655
+    second: iconfreeze_194
+  - first:
+      213: -381267431692510496
+    second: iconfreeze_195
+  - first:
+      213: 2143508397782964365
+    second: iconfreeze_196
+  - first:
+      213: 2579398975770218227
+    second: iconfreeze_197
+  - first:
+      213: 7193337871456415221
+    second: iconfreeze_198
+  - first:
+      213: -4863466155804823652
+    second: iconfreeze_199
+  - first:
+      213: 3034752671851742258
+    second: iconfreeze_200
+  - first:
+      213: -1542826397793964395
+    second: iconfreeze_201
+  - first:
+      213: -6036722058001805505
+    second: iconfreeze_202
+  - first:
+      213: -4038801505782583856
+    second: iconfreeze_203
+  - first:
+      213: -6257179530516018574
+    second: iconfreeze_204
+  - first:
+      213: -3818548326630923493
+    second: iconfreeze_205
+  - first:
+      213: 3430968726838408518
+    second: iconfreeze_206
+  - first:
+      213: 6504308926192771731
+    second: iconfreeze_207
+  - first:
+      213: -3144747744621969162
+    second: iconfreeze_208
+  - first:
+      213: -5151142061664081581
+    second: iconfreeze_209
+  - first:
+      213: 2194699332809039432
+    second: iconfreeze_210
+  - first:
+      213: 3923890428623456683
+    second: iconfreeze_211
+  - first:
+      213: 8846265213284160642
+    second: iconfreeze_212
+  - first:
+      213: -1833282063767446721
+    second: iconfreeze_213
+  - first:
+      213: 1111229652674013544
+    second: iconfreeze_214
+  - first:
+      213: 61836474923885085
+    second: iconfreeze_215
+  - first:
+      213: -83040409126596640
+    second: iconfreeze_216
+  - first:
+      213: 8849549294089420573
+    second: iconfreeze_217
+  - first:
+      213: -1848046221834801560
+    second: iconfreeze_218
+  - first:
+      213: 1268352985186266089
+    second: iconfreeze_219
+  - first:
+      213: 6979447347151936903
+    second: iconfreeze_220
+  - first:
+      213: -8368744771041727656
+    second: iconfreeze_221
+  - first:
+      213: -5266645225810103370
+    second: iconfreeze_222
+  - first:
+      213: -2210112823799019037
+    second: iconfreeze_223
+  - first:
+      213: -3813711181352154448
+    second: iconfreeze_224
+  - first:
+      213: 6359544402201664640
+    second: iconfreeze_225
+  - first:
+      213: -1670117653291196350
+    second: iconfreeze_226
+  - first:
+      213: -3638101383159028608
+    second: iconfreeze_227
+  - first:
+      213: -6259822248723061528
+    second: iconfreeze_228
+  - first:
+      213: -3006728659733701800
+    second: iconfreeze_229
+  - first:
+      213: 4429234621638282175
+    second: iconfreeze_230
+  - first:
+      213: 1258216549179821885
+    second: iconfreeze_231
+  - first:
+      213: 7605346427426123444
+    second: iconfreeze_232
+  - first:
+      213: 5670369573064041524
+    second: iconfreeze_233
+  - first:
+      213: 2433174428608570435
+    second: iconfreeze_234
+  - first:
+      213: 619461156056758621
+    second: iconfreeze_235
+  - first:
+      213: 5449347044121327909
+    second: iconfreeze_236
+  - first:
+      213: 343879533001917591
+    second: iconfreeze_237
+  - first:
+      213: -1429794558447060779
+    second: iconfreeze_238
+  - first:
+      213: 1348705683634254908
+    second: iconfreeze_239
+  - first:
+      213: -2121401087126773618
+    second: iconfreeze_240
+  - first:
+      213: -1107343222122176478
+    second: iconfreeze_241
+  - first:
+      213: 1201577238852524048
+    second: iconfreeze_242
+  - first:
+      213: 5616994573198291223
+    second: iconfreeze_243
+  - first:
+      213: -6164886166855674524
+    second: iconfreeze_244
+  - first:
+      213: -5259513760332876197
+    second: iconfreeze_245
+  - first:
+      213: -2934302100712203294
+    second: iconfreeze_246
+  - first:
+      213: 5581520102271191788
+    second: iconfreeze_247
+  - first:
+      213: 8531838481598906248
+    second: iconfreeze_248
+  - first:
+      213: 1946188832677655432
+    second: iconfreeze_249
+  - first:
+      213: -2601347331888264959
+    second: iconfreeze_250
+  - first:
+      213: 1148015629848571231
+    second: iconfreeze_251
+  - first:
+      213: 4574496767749351370
+    second: iconfreeze_252
+  - first:
+      213: 3271058961297328837
+    second: iconfreeze_253
+  - first:
+      213: -2732821721319001233
+    second: iconfreeze_254
+  - first:
+      213: -3551019080223326742
+    second: iconfreeze_255
+  - first:
+      213: -9215666503780278932
+    second: iconfreeze_256
+  - first:
+      213: -4178844087118381624
+    second: iconfreeze_257
+  - first:
+      213: -1145507893570910787
+    second: iconfreeze_258
+  - first:
+      213: -414247810674976217
+    second: iconfreeze_259
+  - first:
+      213: -6759208983360159113
+    second: iconfreeze_260
+  - first:
+      213: -5697039978061425803
+    second: iconfreeze_261
+  - first:
+      213: -4261621412283180884
+    second: iconfreeze_262
+  - first:
+      213: 7903389338180461863
+    second: iconfreeze_263
+  - first:
+      213: 6396382294201886982
+    second: iconfreeze_264
+  - first:
+      213: -7092032977174474673
+    second: iconfreeze_265
+  - first:
+      213: -7328630186394143555
+    second: iconfreeze_266
+  - first:
+      213: 4126623306578796514
+    second: iconfreeze_267
+  - first:
+      213: 3583010320638929255
+    second: iconfreeze_268
+  - first:
+      213: 3062219383016576987
+    second: iconfreeze_269
+  - first:
+      213: -7253423092226624182
+    second: iconfreeze_270
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: iconfreeze_0
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 1176
+        width: 32
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8a772fc49311c00800000000000000
+      internalID: 869539205707442345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1044
+        width: 141
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19f51d95867eb5a0800000000000000
+      internalID: -6503630495638226660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1126
+        width: 27
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e422b6ac1d9a0c0800000000000000
+      internalID: -4563886080052277751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_3
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 979
+        width: 263
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa002b3d1502f540800000000000000
+      internalID: 5040096556085152425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_4
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 971
+        width: 273
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f8bfbd52c318140800000000000000
+      internalID: 4720120017763143481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_5
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1131
+        width: 67
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f487cb1964de450800000000000000
+      internalID: 6119625060412575559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_6
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 936
+        width: 197
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b555eab68bbb12bb0800000000000000
+      internalID: -4962478913630612133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_7
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1066
+        width: 83
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dba1b68f23703d10800000000000000
+      internalID: 2103307673942469585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_8
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 1176
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc6877bf7b5a6ec0800000000000000
+      internalID: -3572942750267970338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_9
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 1125
+        width: 48
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fab3461fded3780800000000000000
+      internalID: -8701537283985395812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 985
+        width: 53
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1304908d1300e850800000000000000
+      internalID: 6404122095366963994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_11
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1091
+        width: 23
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a465e8facefead10800000000000000
+      internalID: 2138927020760196265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_12
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1111
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d77315ad49bbba50800000000000000
+      internalID: 6538023027191543769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_13
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 999
+        width: 69
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e182c4bac1f4c8490800000000000000
+      internalID: -7742726674805151714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_14
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1087
+        width: 33
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5442f0a73279d5860800000000000000
+      internalID: 7520333131406058565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_15
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 1111
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2d9019a8ecc13f0800000000000000
+      internalID: -928640328611016023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_16
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 1060
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6617d9d9d5f1f26d0800000000000000
+      internalID: -3013155138750811802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_17
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 1082
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db561b38389f56f0800000000000000
+      internalID: -693668450314855471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_18
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 936
+        width: 38
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e33c116b01e0a20800000000000000
+      internalID: 3030377973435022883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_19
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 979
+        width: 37
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dcfdbd80cf7b58f0800000000000000
+      internalID: -550706064434266924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_20
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 957
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d46c0665e259b70800000000000000
+      internalID: 8905074786720697637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_21
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1011
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3fbc470818590c80800000000000000
+      internalID: -8356050773384315075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_22
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 985
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df25db974e4a42b30800000000000000
+      internalID: 4261712448601281277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_23
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 1003
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d811dc7709a3ce10800000000000000
+      internalID: 2216801291220359384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_24
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 904
+        width: 84
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d70ec89c2919b80800000000000000
+      internalID: -8389763236464919223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_25
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 989
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16318ee90ca2cac50800000000000000
+      internalID: 6677759354271699809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_26
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 996
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07dae564cca4d7b00800000000000000
+      internalID: 827900147720433008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_27
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 979
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4969353774dbc9ee0800000000000000
+      internalID: -1252918481740654956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_28
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 979
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c74fcd333af4450800000000000000
+      internalID: 6075253865491758120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_29
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 955
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3b0077b26bdc480800000000000000
+      internalID: -8877238992680995876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 850
+        width: 54
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f877d9d65600b20800000000000000
+      internalID: 3098588065098600230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_31
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 935
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb3bc82133666c60800000000000000
+      internalID: 7811039666509659075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_32
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 0
+        width: 1141
+        height: 964
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee595c22aac980b50800000000000000
+      internalID: 6559665111806875118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_33
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 931
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ab64effab820930800000000000000
+      internalID: 4107999398116899422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_34
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 947
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5033fd8c8d91880800000000000000
+      internalID: -8639636052883864133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_35
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 954
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8cdf747f130b0f70800000000000000
+      internalID: 9154414101194071179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_36
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 934
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b2aff78559bea00800000000000000
+      internalID: 786886767243045753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_37
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 952
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32da84d7ab5e406a0800000000000000
+      internalID: -6483804974378078941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_38
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 947
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810c33596c3e3ddd0800000000000000
+      internalID: -2462374129195302888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_39
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 944
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e987750c689c27690800000000000000
+      internalID: -7605795240085587810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_40
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 913
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb598f9a49f2d190800000000000000
+      internalID: -7939009094201287716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_41
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 934
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3be0c6451eedee50800000000000000
+      internalID: 6840385184194423613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_42
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 868
+        width: 71
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f4a676c3deb96d0800000000000000
+      internalID: -2982529484513980535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_43
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 889
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64048215f7cffe10800000000000000
+      internalID: 2233723795590612076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_44
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 892
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc714e181a25fab0800000000000000
+      internalID: -4975023930285654818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_45
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 866
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c48646da2321570800000000000000
+      internalID: 8435860772313648281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_46
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 866
+        width: 51
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0e4537fa3f33a70800000000000000
+      internalID: 8805649631319220472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_47
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 890
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe27cea189425100800000000000000
+      internalID: 95219363460099775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_48
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 870
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd98c9904973d960800000000000000
+      internalID: 7625571912433311176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_49
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 864
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd50e7e54a4fc1c10800000000000000
+      internalID: 2025762919207011805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_50
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 805
+        width: 57
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0f425e0034fb990800000000000000
+      internalID: -7368096794231377689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_51
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 778
+        width: 43
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4d728ccb3479810800000000000000
+      internalID: 1771959456484545697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_52
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 805
+        width: 19
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123855993a08695c0800000000000000
+      internalID: -4209035361590607071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_53
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 836
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38279482d80c0710800000000000000
+      internalID: 1660712062853523517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_54
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 836
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b3038c6393374c0800000000000000
+      internalID: -4291023112504329347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 739
+        width: 51
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76921b363bd4952c0800000000000000
+      internalID: -4442434124557244057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_56
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 690
+        width: 23
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca217cfe7a8a51740800000000000000
+      internalID: 5122185590439613100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_57
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 736
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dee6c4c83a424310800000000000000
+      internalID: 1387753242863529687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_58
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 712
+        width: 31
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72626dc64058d7aa0800000000000000
+      internalID: -6161622461120633305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_59
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 803
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10732ae855afc5550800000000000000
+      internalID: 6151066436453414657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_60
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 759
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998ad0455f525e8d0800000000000000
+      internalID: -2817804256242980711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_61
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 694
+        width: 61
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e444fad1250518f0800000000000000
+      internalID: -570544134826998560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_62
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 783
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5468fb7a20249e990800000000000000
+      internalID: -7356275937161279931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_63
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 779
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ddaa80cdcdb5c90800000000000000
+      internalID: -7179902343315792517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_64
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 695
+        width: 24
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c2caa3839ef5030800000000000000
+      internalID: 3485761064319855647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_65
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 671
+        width: 19
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78534fdf8031f5df0800000000000000
+      internalID: -189411729984965241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_66
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 716
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5553bb59f8b4470800000000000000
+      internalID: 8379949404906673575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_67
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 712
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e191c3e1d369320800000000000000
+      internalID: 2564304237900668451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_68
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 669
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0520bb99eb6765290800000000000000
+      internalID: -7901997935179922864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_69
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 664
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4627857828393b380800000000000000
+      internalID: -8956653045084032412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_70
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 671
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0983547a2b03f4840800000000000000
+      internalID: 5210436837759596688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_71
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 653
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6276a47775aec7660800000000000000
+      internalID: 7385035150365189926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_72
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 673
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e849b645db15fc90800000000000000
+      internalID: -7136767431670150938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_73
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 667
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b5355fa01f03520800000000000000
+      internalID: 2679906807653292888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_74
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 671
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3178c5a486a663a70800000000000000
+      internalID: 8806343117526304531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_75
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 673
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0bcc23d9001f9540800000000000000
+      internalID: 5016746144297700108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_76
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 671
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aabefe26b1521acd0800000000000000
+      internalID: -2548715114560754774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_77
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 614
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471e51bf91e39eb00800000000000000
+      internalID: 858285485298409844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_78
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 623
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ff2bafe11df15d0800000000000000
+      internalID: -3089520888367612003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_79
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 643
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a598a64556fde7f70800000000000000
+      internalID: 9187025916183349594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_80
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 647
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10ff5cb9f55deb60800000000000000
+      internalID: 7776966662634336283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_81
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 650
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9db7ee0c4bb8d70800000000000000
+      internalID: 9046523017231587790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_82
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 607
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812c07ec0681c5e60800000000000000
+      internalID: 7952257846088876568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_83
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 607
+        width: 27
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8ca314c9ce75a30800000000000000
+      internalID: 4204088933027072231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_84
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 653
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133de767e5620a030800000000000000
+      internalID: 3503842697251050289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_85
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 627
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3dfc658d451bdb0800000000000000
+      internalID: -4777944441517255702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_86
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 582
+        width: 55
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964bc790d8484a940800000000000000
+      internalID: 5306512002233709673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_87
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 607
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5cc13ae6c814d30800000000000000
+      internalID: 4413963516610659746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_88
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 607
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b94951ea9985720800000000000000
+      internalID: 2835184938395147108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_89
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 515
+        width: 47
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe7118df2c1ae340800000000000000
+      internalID: 4893754936905531067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_90
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 619
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ce77eb1238b1db0800000000000000
+      internalID: -4820114795217294289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_91
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 607
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24cd7ced24200f00800000000000000
+      internalID: 1080903690228712490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_92
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 559
+        width: 5
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4535cdd0e7337e630800000000000000
+      internalID: 3956187414159709012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_93
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 552
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70bda0f59264007e0800000000000000
+      internalID: -1801362707446047993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_94
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 558
+        width: 41
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef5a48abd18c3b90800000000000000
+      internalID: -7260785718806814752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_95
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 563
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26e503616dc23d80800000000000000
+      internalID: -8272323747369327057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_96
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 574
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b04c5eb6893af20800000000000000
+      internalID: 3432754930170202949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_97
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 563
+        width: 31
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a78a07fdc845810800000000000000
+      internalID: 1753181046249650699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_98
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 477
+        width: 71
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7307a3fdcdcb163f0800000000000000
+      internalID: -909237992928153545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_99
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 562
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3dbf46c6f92270d0800000000000000
+      internalID: -3426630226609717958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_100
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 560
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd2286983abb2b40800000000000000
+      internalID: 5416627729049202129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_101
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 555
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c212b4b2559a6e0800000000000000
+      internalID: -1825834529489605476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_102
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 563
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f44b17bf63c10c0800000000000000
+      internalID: -4603744265507156202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_103
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 562
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0249772905bb42a0800000000000000
+      internalID: -6752104165390335478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_104
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 518
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04016b6c99c629a00800000000000000
+      internalID: 761790694698651712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_105
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 540
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc46925b012bbc80800000000000000
+      internalID: -8306008755240809270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_106
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 519
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f17e1e9dba90c50800000000000000
+      internalID: 6632020878566039342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_107
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 485
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 462a31d70dabfc3e0800000000000000
+      internalID: -2031199502306401692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_108
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 519
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f17280de60ea4550800000000000000
+      internalID: 6145971408049697266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_109
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 491
+        width: 47
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49989c5443fb6f5c0800000000000000
+      internalID: -4181944972736886380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_110
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 517
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663345ad9b8dcb000800000000000000
+      internalID: 53155588365103974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_111
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 516
+        width: 32
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4124f53f2df3166e0800000000000000
+      internalID: -1846124196986404332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_112
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 511
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3909d9ba2a127c0800000000000000
+      internalID: -4097815327963835488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_113
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 509
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc18058a89082be0800000000000000
+      internalID: -1501939985186022183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_114
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 497
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd9910e7d0afb360800000000000000
+      internalID: 7187640379344788981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_115
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 495
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e95dafe7e854330800000000000000
+      internalID: 3694515745352687171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_116
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 495
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def1a4047f25f57d0800000000000000
+      internalID: -2927530010878533651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_117
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 495
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba67a5fe9299bce10800000000000000
+      internalID: 2219035646798493355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_118
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 506
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab77f7902cf48430800000000000000
+      internalID: 3784426803816790952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_119
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 496
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5dcd97f8e246360800000000000000
+      internalID: 7161900501185648096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 453
+        width: 5
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2583a5efd3b412960800000000000000
+      internalID: 7575418777846298706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_121
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 468
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d73fba80465e35b0800000000000000
+      internalID: -5386773269082851368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_122
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 428
+        width: 39
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e378aa350f2fe690800000000000000
+      internalID: -7570780749081054234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_123
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 467
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5bffa547a4b06070800000000000000
+      internalID: 8097670760533850975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_124
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 442
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80174ac92a23db90800000000000000
+      internalID: -7218379418769092469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_125
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 388
+        width: 32
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2393eaf79868ede0800000000000000
+      internalID: -1303677090165189846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_126
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 467
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2866916e14b43a0800000000000000
+      internalID: -6680173165749566796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_127
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 440
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65461ee70173879b0800000000000000
+      internalID: -5082251635499899818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_128
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 431
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c85d23f5767ece0800000000000000
+      internalID: -1376017502565987252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_129
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 453
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6382063eb00eee3c0800000000000000
+      internalID: -4328275850192476106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_130
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 432
+        width: 55
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10755cc063d8b1de0800000000000000
+      internalID: -1361339199067433215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_131
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 432
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e3478e8fb9baf10800000000000000
+      internalID: 2282089129547415136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_132
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 430
+        width: 28
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0018b4372f7bcb0800000000000000
+      internalID: -4848139896839143185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_133
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 423
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b751062d53c9a90800000000000000
+      internalID: -7305905317830362303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_134
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 431
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229b00cbd0e6754f0800000000000000
+      internalID: -840081800213513950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_135
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 396
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0f52991edb5ec40800000000000000
+      internalID: 5541043693183955181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_136
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 409
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1c11630af21b8a0800000000000000
+      internalID: -6291194839311466002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_137
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 403
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6c0e78b2b80bd90800000000000000
+      internalID: -7084009194774280544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_138
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 408
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fe94f3fdf8ae950800000000000000
+      internalID: 6479149202928168731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_139
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 321
+        width: 67
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea581a8e0ede5620800000000000000
+      internalID: 2764891375279823584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_140
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 410
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36f9e4b306ff3550800000000000000
+      internalID: 6142898912537212478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_141
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 340
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73514eca8e310a3a0800000000000000
+      internalID: -6656298359199623881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_142
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 321
+        width: 30
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07148b1a2e29f6740800000000000000
+      internalID: 5147494401181237616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_143
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 363
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4cb0265f3c42370800000000000000
+      internalID: 8296971872202638529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_144
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 380
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57923ca5e1dad7a50800000000000000
+      internalID: 6520558181385709941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_145
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 386
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4664544f8a95e80800000000000000
+      internalID: -8189328680308808527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_146
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 368
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83bf6c3d8f0a5c4a0800000000000000
+      internalID: -6573671090512004296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_147
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 372
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f71389aa7dfa2010800000000000000
+      internalID: 1165022156900472821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_148
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 362
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6aab50228fcf8e60800000000000000
+      internalID: 7966814423637273196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_149
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 337
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977f5584b81b3d380800000000000000
+      internalID: -8947612822882879623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_150
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 321
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73325ae3b40ec620800000000000000
+      internalID: 2796177589420569469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_151
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 301
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c611f437949ed730800000000000000
+      internalID: 4025818494064989896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_152
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 313
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73cd3c859901a4f40800000000000000
+      internalID: 5713397328078167095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_153
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 274
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef637a99a3b514780800000000000000
+      internalID: -8700572697858984194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_154
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 256
+        width: 43
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6691fc065cf2640800000000000000
+      internalID: 5057477926142437054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_155
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 293
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295d3459c9803fcc0800000000000000
+      internalID: -3678587002019392110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_156
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 307
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e29a9bc953394a30800000000000000
+      internalID: 4199944588260709097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_157
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 315
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0947d11dd3af83680800000000000000
+      internalID: -8774988730523093872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_158
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 301
+        width: 52
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3771a121c48def4f0800000000000000
+      internalID: -792958663137814669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_159
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 299
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ead15ae8fb119f0800000000000000
+      internalID: -499407464284967356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_160
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 49
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408215e1167c91400800000000000000
+      internalID: 295486470503868420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_161
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 145
+        width: 59
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b008a2d888bfcb0800000000000000
+      internalID: -4829116035539924195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_162
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 256
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786810670d5d63090800000000000000
+      internalID: -8055015792195828089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_163
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 253
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ef4fa67792c7480800000000000000
+      internalID: -8900193170718654891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_164
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 234
+        width: 95
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab88b2271a2d2e9f0800000000000000
+      internalID: -440558222681864006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_165
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 239
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bf08cf066827bb0800000000000000
+      internalID: -4939738090160718997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_166
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 260
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fe5877776ade1b0800000000000000
+      internalID: -5625657327479296145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_167
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 269
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0f2919fca2e9ce0800000000000000
+      internalID: -1396631763449351972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_168
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 235
+        width: 45
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf04bf76b04babc0800000000000000
+      internalID: -3770849110421925948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_169
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 240
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e32cfd34c0dc910800000000000000
+      internalID: 1859155706830274166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_170
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 256
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938f66b87cace7d70800000000000000
+      internalID: 9042888060192618553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_171
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 272
+        width: 22
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8f5577f19c585c0800000000000000
+      internalID: -4213740739351938885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_172
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 201
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2682d16065551180800000000000000
+      internalID: -9145309595859515860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_173
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 183
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d04508273fa25c0800000000000000
+      internalID: -4239308426111087272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_174
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 157
+        width: 45
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1e581c08a2081d0800000000000000
+      internalID: -3350631390272691729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_175
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 212
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e6b875ef06e4610800000000000000
+      internalID: 1607328762524560919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_176
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 218
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7d1a388ac885100800000000000000
+      internalID: 96982047379281838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_177
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 190
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c6cb64ec98ee9b0800000000000000
+      internalID: -5048946613192725467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_178
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 207
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a764de5010522f4f0800000000000000
+      internalID: -796533497766525318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_179
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 188
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763bef91e3a530530800000000000000
+      internalID: 3819996131710907239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_180
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 210
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29686ab68896f0ee0800000000000000
+      internalID: -1292698533389498734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_181
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 189
+        width: 40
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5c162873f772220800000000000000
+      internalID: 2461075597768639938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_182
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 187
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c4d69b83f883a80800000000000000
+      internalID: -8486876023987811207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_183
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 185
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ccaff7bbbc8b5cf0800000000000000
+      internalID: -262461415397282622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_184
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 189
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e0d138c4b97bb10800000000000000
+      internalID: 1997235712681643569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_185
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 169
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c30d703ea65c9d0800000000000000
+      internalID: -2754678073745982330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_186
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 180
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6509fc48818b600800000000000000
+      internalID: 484163918639421094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_187
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 167
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a877b5f176cc8170800000000000000
+      internalID: 8182132815781394600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_188
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 169
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664edc6f9f7186b90800000000000000
+      internalID: -7248517237897829274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_189
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 143
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e676c2b979493340800000000000000
+      internalID: 4843983661252900582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_190
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 157
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9818cb79a519b7a50800000000000000
+      internalID: 6519964703827722633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_191
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 145
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa82661ca2ba6770800000000000000
+      internalID: 8604886490224429728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_192
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 110
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd85e1a8caa40b540800000000000000
+      internalID: 5021595689430178012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_193
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 135
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd80f8d602ddd3720800000000000000
+      internalID: 2827659272405321951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_194
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 103
+        width: 40
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19449ea2881c12fb0800000000000000
+      internalID: -4674242147654220655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_195
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 124
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eada897a4775baf0800000000000000
+      internalID: -381267431692510496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_196
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 118
+        width: 40
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d889beee7854fbd10800000000000000
+      internalID: 2143508397782964365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_197
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 118
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe4ac4c3bddbc320800000000000000
+      internalID: 2579398975770218227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_198
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 124
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd2681aeaed3d360800000000000000
+      internalID: 7193337871456415221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_199
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 124
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f6e1e8c4f718cb0800000000000000
+      internalID: -4863466155804823652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_200
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 120
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23404eae97b9d1a20800000000000000
+      internalID: 3034752671851742258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_201
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 93
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e2561c097c69ae0800000000000000
+      internalID: -1542826397793964395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_202
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 124
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f890da541493ca0800000000000000
+      internalID: -6036722058001805505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_203
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 124
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd2481dd6b43f7c0800000000000000
+      internalID: -4038801505782583856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_204
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 124
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a4fb37e580a29a0800000000000000
+      internalID: -6257179530516018574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_205
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 70
+        width: 18
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b136089478ac10bc0800000000000000
+      internalID: -3818548326630923493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_206
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 80
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6457da601ef3d9f20800000000000000
+      internalID: 3430968726838408518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_207
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 101
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3926f1fc182f34a50800000000000000
+      internalID: 6504308926192771731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_208
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 59
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0c89d769c9b54d0800000000000000
+      internalID: -3144747744621969162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_209
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 60
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35960fa36977388b0800000000000000
+      internalID: -5151142061664081581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_210
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 54
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e9ed84a63257e10800000000000000
+      internalID: 2194699332809039432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_211
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 54
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba908af1e85747630800000000000000
+      internalID: 3923890428623456683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_212
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 66
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28492ba875f34ca70800000000000000
+      internalID: 8846265213284160642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_213
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 71
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3bdb081dafde86e0800000000000000
+      internalID: -1833282063767446721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_214
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 80
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869e3874b71eb6f00800000000000000
+      internalID: 1111229652674013544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_215
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 58
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12200242ffabd000800000000000000
+      internalID: 61836474923885085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_216
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 56
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef8108103bf8def0800000000000000
+      internalID: -83040409126596640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_217
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 56
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f3280323aefca70800000000000000
+      internalID: 8849549294089420573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_218
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 54
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ea80ba0cb6a56e0800000000000000
+      internalID: -1848046221834801560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_219
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 59
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb65dbe1581a9110800000000000000
+      internalID: 1268352985186266089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_220
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 54
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d988f226afbd060800000000000000
+      internalID: 6979447347151936903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_221
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 62
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b662268fe3cdb80800000000000000
+      internalID: -8368744771041727656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_222
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 57
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3f49d221e19e6b0800000000000000
+      internalID: -5266645225810103370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_223
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 60
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e98cefa81a1451e0800000000000000
+      internalID: -2210112823799019037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_224
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 50
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bac19fe2e9f21bc0800000000000000
+      internalID: -3813711181352154448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_225
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 64
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08cdd8280f3a14850800000000000000
+      internalID: 6359544402201664640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_226
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 15
+        width: 45
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240287ec7dc82d8e0800000000000000
+      internalID: -1670117653291196350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_227
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 59
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084e2f7411ed28dc0800000000000000
+      internalID: -3638101383159028608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_228
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 48
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e466cba4d4a029a0800000000000000
+      internalID: -6259822248723061528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_229
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 58
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b169cd634f546d0800000000000000
+      internalID: -3006728659733701800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_230
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 56
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb8c99db6dc77d30800000000000000
+      internalID: 4429234621638282175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_231
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 57
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f81600945167110800000000000000
+      internalID: 1258216549179821885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_232
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 59
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be2588e74e9b8960800000000000000
+      internalID: 7605346427426123444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_233
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 56
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4346aa3751331be40800000000000000
+      internalID: 5670369573064041524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_234
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 0
+        width: 101
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34427c5504f54c120800000000000000
+      internalID: 2433174428608570435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_235
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 58
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d597aeea3a4c89800800000000000000
+      internalID: 619461156056758621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_236
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 58
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5293da6c348ff9b40800000000000000
+      internalID: 5449347044121327909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_237
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 15
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7944b120d94b5c400800000000000000
+      internalID: 343879533001917591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_238
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 58
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8f9f9ac69582ce0800000000000000
+      internalID: -1429794558447060779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_239
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 59
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34f19b6ca097b210800000000000000
+      internalID: 1348705683634254908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_240
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 45
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e806eaf63f44f82e0800000000000000
+      internalID: -2121401087126773618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_241
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 36
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220a8f8d43de1a0f0800000000000000
+      internalID: -1107343222122176478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_242
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 39
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018dffbe12cdca010800000000000000
+      internalID: 1201577238852524048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_243
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 37
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711f7c0edc293fd40800000000000000
+      internalID: 5616994573198291223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_244
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 0
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46519d7b1bce17aa0800000000000000
+      internalID: -6164886166855674524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_245
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 37
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b567410e9147207b0800000000000000
+      internalID: -5259513760332876197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_246
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 34
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ebdd5739c34747d0800000000000000
+      internalID: -2934302100712203294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_247
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 27
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea839af5fa857d40800000000000000
+      internalID: 5581520102271191788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_248
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 0
+        width: 24
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ff5b835ed276670800000000000000
+      internalID: 8531838481598906248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_249
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 136
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88375959e60420b10800000000000000
+      internalID: 1946188832677655432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_250
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 23
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109c369526826ebd0800000000000000
+      internalID: -2601347331888264959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_251
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 6
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d68b502229eef00800000000000000
+      internalID: 1148015629848571231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_252
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 15
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac76fd3d290eb7f30800000000000000
+      internalID: 4574496767749351370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_253
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 23
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca4c736bc2256d20800000000000000
+      internalID: 3271058961297328837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_254
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 15
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f633f42af11131ad0800000000000000
+      internalID: -2732821721319001233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_255
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 15
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed77ace5fe38bec0800000000000000
+      internalID: -3551019080223326742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_256
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 15
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6dd5b934206b1080800000000000000
+      internalID: -9215666503780278932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_257
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 19
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd31977173c106c0800000000000000
+      internalID: -4178844087118381624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_258
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 15
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5cc44d3a65a10f0800000000000000
+      internalID: -1145507893570910787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_259
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 21
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a1cbb9fcb404af0800000000000000
+      internalID: -414247810674976217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_260
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 12
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7724030dd377232a0800000000000000
+      internalID: -6759208983360159113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_261
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 17
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573137cf25c00f0b0800000000000000
+      internalID: -5697039978061425803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_262
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 0
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca899a197edabd4c0800000000000000
+      internalID: -4261621412283180884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_263
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 6
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7252bd7aaba7ead60800000000000000
+      internalID: 7903389338180461863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_264
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 9
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609608d9ec384c850800000000000000
+      internalID: 6396382294201886982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_265
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 0
+        width: 38
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40d82c1599049d90800000000000000
+      internalID: -7092032977174474673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_266
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 9
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4b5c99ca97b4a90800000000000000
+      internalID: -7328630186394143555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_267
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 5
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef1a769806b44930800000000000000
+      internalID: 4126623306578796514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_268
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 0
+        width: 45
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769ed3c27e869b130800000000000000
+      internalID: 3583010320638929255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_269
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 0
+        width: 109
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7d405fd403f7a20800000000000000
+      internalID: 3062219383016576987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iconfreeze_270
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 0
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45773eb02aa65b90800000000000000
+      internalID: -7253423092226624182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      iconfreeze_0: 869539205707442345
+      iconfreeze_1: -6503630495638226660
+      iconfreeze_10: 6404122095366963994
+      iconfreeze_100: 5416627729049202129
+      iconfreeze_101: -1825834529489605476
+      iconfreeze_102: -4603744265507156202
+      iconfreeze_103: -6752104165390335478
+      iconfreeze_104: 761790694698651712
+      iconfreeze_105: -8306008755240809270
+      iconfreeze_106: 6632020878566039342
+      iconfreeze_107: -2031199502306401692
+      iconfreeze_108: 6145971408049697266
+      iconfreeze_109: -4181944972736886380
+      iconfreeze_11: 2138927020760196265
+      iconfreeze_110: 53155588365103974
+      iconfreeze_111: -1846124196986404332
+      iconfreeze_112: -4097815327963835488
+      iconfreeze_113: -1501939985186022183
+      iconfreeze_114: 7187640379344788981
+      iconfreeze_115: 3694515745352687171
+      iconfreeze_116: -2927530010878533651
+      iconfreeze_117: 2219035646798493355
+      iconfreeze_118: 3784426803816790952
+      iconfreeze_119: 7161900501185648096
+      iconfreeze_12: 6538023027191543769
+      iconfreeze_120: 7575418777846298706
+      iconfreeze_121: -5386773269082851368
+      iconfreeze_122: -7570780749081054234
+      iconfreeze_123: 8097670760533850975
+      iconfreeze_124: -7218379418769092469
+      iconfreeze_125: -1303677090165189846
+      iconfreeze_126: -6680173165749566796
+      iconfreeze_127: -5082251635499899818
+      iconfreeze_128: -1376017502565987252
+      iconfreeze_129: -4328275850192476106
+      iconfreeze_13: -7742726674805151714
+      iconfreeze_130: -1361339199067433215
+      iconfreeze_131: 2282089129547415136
+      iconfreeze_132: -4848139896839143185
+      iconfreeze_133: -7305905317830362303
+      iconfreeze_134: -840081800213513950
+      iconfreeze_135: 5541043693183955181
+      iconfreeze_136: -6291194839311466002
+      iconfreeze_137: -7084009194774280544
+      iconfreeze_138: 6479149202928168731
+      iconfreeze_139: 2764891375279823584
+      iconfreeze_14: 7520333131406058565
+      iconfreeze_140: 6142898912537212478
+      iconfreeze_141: -6656298359199623881
+      iconfreeze_142: 5147494401181237616
+      iconfreeze_143: 8296971872202638529
+      iconfreeze_144: 6520558181385709941
+      iconfreeze_145: -8189328680308808527
+      iconfreeze_146: -6573671090512004296
+      iconfreeze_147: 1165022156900472821
+      iconfreeze_148: 7966814423637273196
+      iconfreeze_149: -8947612822882879623
+      iconfreeze_15: -928640328611016023
+      iconfreeze_150: 2796177589420569469
+      iconfreeze_151: 4025818494064989896
+      iconfreeze_152: 5713397328078167095
+      iconfreeze_153: -8700572697858984194
+      iconfreeze_154: 5057477926142437054
+      iconfreeze_155: -3678587002019392110
+      iconfreeze_156: 4199944588260709097
+      iconfreeze_157: -8774988730523093872
+      iconfreeze_158: -792958663137814669
+      iconfreeze_159: -499407464284967356
+      iconfreeze_16: -3013155138750811802
+      iconfreeze_160: 295486470503868420
+      iconfreeze_161: -4829116035539924195
+      iconfreeze_162: -8055015792195828089
+      iconfreeze_163: -8900193170718654891
+      iconfreeze_164: -440558222681864006
+      iconfreeze_165: -4939738090160718997
+      iconfreeze_166: -5625657327479296145
+      iconfreeze_167: -1396631763449351972
+      iconfreeze_168: -3770849110421925948
+      iconfreeze_169: 1859155706830274166
+      iconfreeze_17: -693668450314855471
+      iconfreeze_170: 9042888060192618553
+      iconfreeze_171: -4213740739351938885
+      iconfreeze_172: -9145309595859515860
+      iconfreeze_173: -4239308426111087272
+      iconfreeze_174: -3350631390272691729
+      iconfreeze_175: 1607328762524560919
+      iconfreeze_176: 96982047379281838
+      iconfreeze_177: -5048946613192725467
+      iconfreeze_178: -796533497766525318
+      iconfreeze_179: 3819996131710907239
+      iconfreeze_18: 3030377973435022883
+      iconfreeze_180: -1292698533389498734
+      iconfreeze_181: 2461075597768639938
+      iconfreeze_182: -8486876023987811207
+      iconfreeze_183: -262461415397282622
+      iconfreeze_184: 1997235712681643569
+      iconfreeze_185: -2754678073745982330
+      iconfreeze_186: 484163918639421094
+      iconfreeze_187: 8182132815781394600
+      iconfreeze_188: -7248517237897829274
+      iconfreeze_189: 4843983661252900582
+      iconfreeze_19: -550706064434266924
+      iconfreeze_190: 6519964703827722633
+      iconfreeze_191: 8604886490224429728
+      iconfreeze_192: 5021595689430178012
+      iconfreeze_193: 2827659272405321951
+      iconfreeze_194: -4674242147654220655
+      iconfreeze_195: -381267431692510496
+      iconfreeze_196: 2143508397782964365
+      iconfreeze_197: 2579398975770218227
+      iconfreeze_198: 7193337871456415221
+      iconfreeze_199: -4863466155804823652
+      iconfreeze_2: -4563886080052277751
+      iconfreeze_20: 8905074786720697637
+      iconfreeze_200: 3034752671851742258
+      iconfreeze_201: -1542826397793964395
+      iconfreeze_202: -6036722058001805505
+      iconfreeze_203: -4038801505782583856
+      iconfreeze_204: -6257179530516018574
+      iconfreeze_205: -3818548326630923493
+      iconfreeze_206: 3430968726838408518
+      iconfreeze_207: 6504308926192771731
+      iconfreeze_208: -3144747744621969162
+      iconfreeze_209: -5151142061664081581
+      iconfreeze_21: -8356050773384315075
+      iconfreeze_210: 2194699332809039432
+      iconfreeze_211: 3923890428623456683
+      iconfreeze_212: 8846265213284160642
+      iconfreeze_213: -1833282063767446721
+      iconfreeze_214: 1111229652674013544
+      iconfreeze_215: 61836474923885085
+      iconfreeze_216: -83040409126596640
+      iconfreeze_217: 8849549294089420573
+      iconfreeze_218: -1848046221834801560
+      iconfreeze_219: 1268352985186266089
+      iconfreeze_22: 4261712448601281277
+      iconfreeze_220: 6979447347151936903
+      iconfreeze_221: -8368744771041727656
+      iconfreeze_222: -5266645225810103370
+      iconfreeze_223: -2210112823799019037
+      iconfreeze_224: -3813711181352154448
+      iconfreeze_225: 6359544402201664640
+      iconfreeze_226: -1670117653291196350
+      iconfreeze_227: -3638101383159028608
+      iconfreeze_228: -6259822248723061528
+      iconfreeze_229: -3006728659733701800
+      iconfreeze_23: 2216801291220359384
+      iconfreeze_230: 4429234621638282175
+      iconfreeze_231: 1258216549179821885
+      iconfreeze_232: 7605346427426123444
+      iconfreeze_233: 5670369573064041524
+      iconfreeze_234: 2433174428608570435
+      iconfreeze_235: 619461156056758621
+      iconfreeze_236: 5449347044121327909
+      iconfreeze_237: 343879533001917591
+      iconfreeze_238: -1429794558447060779
+      iconfreeze_239: 1348705683634254908
+      iconfreeze_24: -8389763236464919223
+      iconfreeze_240: -2121401087126773618
+      iconfreeze_241: -1107343222122176478
+      iconfreeze_242: 1201577238852524048
+      iconfreeze_243: 5616994573198291223
+      iconfreeze_244: -6164886166855674524
+      iconfreeze_245: -5259513760332876197
+      iconfreeze_246: -2934302100712203294
+      iconfreeze_247: 5581520102271191788
+      iconfreeze_248: 8531838481598906248
+      iconfreeze_249: 1946188832677655432
+      iconfreeze_25: 6677759354271699809
+      iconfreeze_250: -2601347331888264959
+      iconfreeze_251: 1148015629848571231
+      iconfreeze_252: 4574496767749351370
+      iconfreeze_253: 3271058961297328837
+      iconfreeze_254: -2732821721319001233
+      iconfreeze_255: -3551019080223326742
+      iconfreeze_256: -9215666503780278932
+      iconfreeze_257: -4178844087118381624
+      iconfreeze_258: -1145507893570910787
+      iconfreeze_259: -414247810674976217
+      iconfreeze_26: 827900147720433008
+      iconfreeze_260: -6759208983360159113
+      iconfreeze_261: -5697039978061425803
+      iconfreeze_262: -4261621412283180884
+      iconfreeze_263: 7903389338180461863
+      iconfreeze_264: 6396382294201886982
+      iconfreeze_265: -7092032977174474673
+      iconfreeze_266: -7328630186394143555
+      iconfreeze_267: 4126623306578796514
+      iconfreeze_268: 3583010320638929255
+      iconfreeze_269: 3062219383016576987
+      iconfreeze_27: -1252918481740654956
+      iconfreeze_270: -7253423092226624182
+      iconfreeze_28: 6075253865491758120
+      iconfreeze_29: -8877238992680995876
+      iconfreeze_3: 5040096556085152425
+      iconfreeze_30: 3098588065098600230
+      iconfreeze_31: 7811039666509659075
+      iconfreeze_32: 6559665111806875118
+      iconfreeze_33: 4107999398116899422
+      iconfreeze_34: -8639636052883864133
+      iconfreeze_35: 9154414101194071179
+      iconfreeze_36: 786886767243045753
+      iconfreeze_37: -6483804974378078941
+      iconfreeze_38: -2462374129195302888
+      iconfreeze_39: -7605795240085587810
+      iconfreeze_4: 4720120017763143481
+      iconfreeze_40: -7939009094201287716
+      iconfreeze_41: 6840385184194423613
+      iconfreeze_42: -2982529484513980535
+      iconfreeze_43: 2233723795590612076
+      iconfreeze_44: -4975023930285654818
+      iconfreeze_45: 8435860772313648281
+      iconfreeze_46: 8805649631319220472
+      iconfreeze_47: 95219363460099775
+      iconfreeze_48: 7625571912433311176
+      iconfreeze_49: 2025762919207011805
+      iconfreeze_5: 6119625060412575559
+      iconfreeze_50: -7368096794231377689
+      iconfreeze_51: 1771959456484545697
+      iconfreeze_52: -4209035361590607071
+      iconfreeze_53: 1660712062853523517
+      iconfreeze_54: -4291023112504329347
+      iconfreeze_55: -4442434124557244057
+      iconfreeze_56: 5122185590439613100
+      iconfreeze_57: 1387753242863529687
+      iconfreeze_58: -6161622461120633305
+      iconfreeze_59: 6151066436453414657
+      iconfreeze_6: -4962478913630612133
+      iconfreeze_60: -2817804256242980711
+      iconfreeze_61: -570544134826998560
+      iconfreeze_62: -7356275937161279931
+      iconfreeze_63: -7179902343315792517
+      iconfreeze_64: 3485761064319855647
+      iconfreeze_65: -189411729984965241
+      iconfreeze_66: 8379949404906673575
+      iconfreeze_67: 2564304237900668451
+      iconfreeze_68: -7901997935179922864
+      iconfreeze_69: -8956653045084032412
+      iconfreeze_7: 2103307673942469585
+      iconfreeze_70: 5210436837759596688
+      iconfreeze_71: 7385035150365189926
+      iconfreeze_72: -7136767431670150938
+      iconfreeze_73: 2679906807653292888
+      iconfreeze_74: 8806343117526304531
+      iconfreeze_75: 5016746144297700108
+      iconfreeze_76: -2548715114560754774
+      iconfreeze_77: 858285485298409844
+      iconfreeze_78: -3089520888367612003
+      iconfreeze_79: 9187025916183349594
+      iconfreeze_8: -3572942750267970338
+      iconfreeze_80: 7776966662634336283
+      iconfreeze_81: 9046523017231587790
+      iconfreeze_82: 7952257846088876568
+      iconfreeze_83: 4204088933027072231
+      iconfreeze_84: 3503842697251050289
+      iconfreeze_85: -4777944441517255702
+      iconfreeze_86: 5306512002233709673
+      iconfreeze_87: 4413963516610659746
+      iconfreeze_88: 2835184938395147108
+      iconfreeze_89: 4893754936905531067
+      iconfreeze_9: -8701537283985395812
+      iconfreeze_90: -4820114795217294289
+      iconfreeze_91: 1080903690228712490
+      iconfreeze_92: 3956187414159709012
+      iconfreeze_93: -1801362707446047993
+      iconfreeze_94: -7260785718806814752
+      iconfreeze_95: -8272323747369327057
+      iconfreeze_96: 3432754930170202949
+      iconfreeze_97: 1753181046249650699
+      iconfreeze_98: -909237992928153545
+      iconfreeze_99: -3426630226609717958
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

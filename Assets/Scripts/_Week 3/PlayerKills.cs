@@ -28,7 +28,7 @@ public class PlayerKills : MonoBehaviour
     {
         // TODO: Call the function that updates the kills UI.
 
-
+        UpdateKillsUI(); // FIXED
 
         if (showDebugLogs == true)
         {
@@ -57,7 +57,6 @@ public class PlayerKills : MonoBehaviour
         {
             // TODO: Call AddKills and give it debugAddAmount.
             AddKills(debugAddAmount);
-
         }
 
         // If the Reset Kills key is pressed,
@@ -83,7 +82,6 @@ public class PlayerKills : MonoBehaviour
 
         // TODO: Call the function that updates the kills UI.
         UpdateKillsUI();
-
     }
 
     public void ResetKills()
@@ -91,10 +89,8 @@ public class PlayerKills : MonoBehaviour
         // TODO: Set the player's current kills back to 0.
         currentKills = 0;
 
-
         // TODO: Call the function that updates the kills UI.
         UpdateKillsUI();
-
     }
 
     public void DebugAddKill()
@@ -118,6 +114,9 @@ public class PlayerKills : MonoBehaviour
         {
             return;
         }
+
+        // FIXED: Update the goblin kill counter.
+        killsText.text = killsPrefix + currentKills.ToString();
 
         if (gameOverKillsText != null)
         {
