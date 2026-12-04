@@ -287,11 +287,6 @@ MonoBehaviour:
   - {x: 0.5, y: -0.5, z: 0}
   - {x: 0.5, y: 0.5, z: 0}
   - {x: -0.5, y: 0.5, z: 0}
---- !u!1 &141345174 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2731901095995765713, guid: 05f6b443330f3e142bbfdcbf82a7381a, type: 3}
-  m_PrefabInstance: {fileID: 896476622}
-  m_PrefabAsset: {fileID: 0}
 --- !u!212 &181675687 stripped
 SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 5232989873491534599, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
@@ -309,16 +304,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c3eb7fce2037f8a498317b4532294bc3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxFreezeUses: 5
-  freezeCost: 10
   freezeDuration: 3
-  playerMoney: {fileID: 0}
-  freezeIcons: []
---- !u!1 &184970984 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8521941176457701818, guid: 05f6b443330f3e142bbfdcbf82a7381a, type: 3}
-  m_PrefabInstance: {fileID: 896476622}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &340654398
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -726,11 +712,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4903dc5a2bf3a6469704d725a47efaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenu
---- !u!1 &807766100 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6351333628471558187, guid: 05f6b443330f3e142bbfdcbf82a7381a, type: 3}
-  m_PrefabInstance: {fileID: 896476622}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &849595753
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -29946,6 +29927,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1119204984940622415, guid: 05f6b443330f3e142bbfdcbf82a7381a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1145508314248939076, guid: 05f6b443330f3e142bbfdcbf82a7381a, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -30179,6 +30164,10 @@ PrefabInstance:
       value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 3564232939708847522, guid: 05f6b443330f3e142bbfdcbf82a7381a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3645811469340776085, guid: 05f6b443330f3e142bbfdcbf82a7381a, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
@@ -30546,6 +30535,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 6351333628471558187, guid: 05f6b443330f3e142bbfdcbf82a7381a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6363417051032852377, guid: 05f6b443330f3e142bbfdcbf82a7381a, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -30619,6 +30612,10 @@ PrefabInstance:
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 8120952972106530670, guid: 05f6b443330f3e142bbfdcbf82a7381a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8521941176457701818, guid: 05f6b443330f3e142bbfdcbf82a7381a, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
@@ -30977,11 +30974,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1177783212 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3645811469340776085, guid: 05f6b443330f3e142bbfdcbf82a7381a, type: 3}
-  m_PrefabInstance: {fileID: 896476622}
-  m_PrefabAsset: {fileID: 0}
 --- !u!114 &1371412499
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31020,11 +31012,6 @@ MonoBehaviour:
 Transform:
   m_CorrespondingSourceObject: {fileID: 2708514085674736062, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
   m_PrefabInstance: {fileID: 340654398}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &1414581657 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1119204984940622415, guid: 05f6b443330f3e142bbfdcbf82a7381a, type: 3}
-  m_PrefabInstance: {fileID: 896476622}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1428385756 stripped
 GameObject:
@@ -31318,16 +31305,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c3eb7fce2037f8a498317b4532294bc3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxFreezeUses: 5
-  freezeCost: 10
   freezeDuration: 3
-  playerMoney: {fileID: 1606249377}
-  freezeIcons:
-  - {fileID: 141345174}
-  - {fileID: 807766100}
-  - {fileID: 1177783212}
-  - {fileID: 1414581657}
-  - {fileID: 184970984}
 --- !u!114 &1606249376 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8494038984796728227, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
